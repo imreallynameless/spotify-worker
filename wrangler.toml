@@ -1,0 +1,7 @@
+name = "spotify"
+main = "src/index.js"
+compatibility_date = "2024-11-01"
+
+# Custom route (your existing worker is at spotify.leiwuhoo.workers.dev)
+# Secrets are set via: wrangler secret put CLIENT_ID / CLIENT_SECRET / REFRESH_TOKEN
+# Or in the Cloudflare dashboard under Workers → spotify → Settings → Variables
